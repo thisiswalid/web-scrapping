@@ -1,5 +1,7 @@
 from playwright.sync_api import sync_playwright
 import random
+import time
+import pyautogui
 
 USER_AGENTS = [
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
@@ -19,4 +21,14 @@ with sync_playwright() as p:
 
     print(page.evaluate("navigator.userAgent"))
 
-    
+
+
+
+    # mouse movement
+    for i in range(20):
+        pyautogui.moveTo(10+i*10, 15+i*4)
+        #small mouse puse
+
+        time.sleep(1)
+    time.sleep(2)
+    browser.close()
