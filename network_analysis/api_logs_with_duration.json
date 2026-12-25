@@ -1,0 +1,542 @@
+[
+    {
+        "method": "GET",
+        "url": "https://rabbil.com/api/v1/footer",
+        "duration_ms": 136.45,
+        "status": 200,
+        "res_body": {
+            "data": {
+                "about": "<p>লার্ন উইথ রব্বিল একটি শীর্ষস্থানীয় এডুটেক প্ল্যাটফর্ম যা সফটওয়্যার ডেভেলপমেন্টে বিশেষভাবে পরিচিত। আমরা মোবাইল ও ওয়েব ডেভেলপমেন্টে প্রধান কোর্সগুলো অনলাইনে প্রদান করি। গবেষণা ও উন্নয়ন, শিক্ষাদান, এবং সম্প্রদায়ের নেতৃত্ব প্রদান আমাদের মূল লক্ষ্য</p>",
+                "address": "ঢাকা, বাংলাদেশ",
+                "rights": "2026. লার্ন উইথ রব্বিল - সর্বস্বত্ব সংরক্ষিত। Trade license No: TRAD/DNCC/024713/2025",
+                "socials": {
+                    "facebook": "https://www.facebook.com/programmerRabbil",
+                    "youtube": "https://www.youtube.com/c/RabbilHasanRupom",
+                    "linkedin": "https://www.linkedin.com/company/learnwithrabbil"
+                },
+                "paymentLogos": [
+                    "https://files.rabbil.com/footer-payment-logos/rBttufZ9XHHqza4BmqUgK0lScRMzBgB523R77zKI.png",
+                    "https://files.rabbil.com/footer-payment-logos/co2dqAXiBiUEmdjMqfbFMLuhfCgfsuZnRxiud5Ae.png",
+                    "https://files.rabbil.com/footer-payment-logos/sRJVADPo1vGwduGvtCSlhVVkCXJJkQpWzuuxjZb0.png",
+                    "https://files.rabbil.com/footer-payment-logos/r3zCZ9k6C1l3JdL2rXNS4N8uiAJ97JfbgUFzGmod.png",
+                    "https://files.rabbil.com/footer-payment-logos/jp6GQm1fWLPL0RzZ7riA1u5aFErBAPMTSNnLgKsf.png"
+                ]
+            },
+            "message": ""
+        },
+        "req_body": null
+    },
+    {
+        "method": "GET",
+        "url": "https://rabbil.com/api/v1/home/why-choose-us",
+        "duration_ms": 137.74,
+        "status": 200,
+        "res_body": {
+            "data": {
+                "name": "কেনো প্রোগ্রামিং শিখবে",
+                "title": "নতুন প্রজন্ম প্রস্তুত হবে নতুনের জন্য",
+                "description": "<p>আজকের ডিজিটাল যুগে প্রোগ্রামিং শেখা একটি অত্যন্ত গুরুত্বপূর্ণ দক্ষতা। প্রোগ্রামিং শেখার মাধ্যমে আপনি শুধু কোড লিখতে জানবেন না, বরং প্রযুক্তির ভাষা বোঝার ক্ষমতাও অর্জন করবেন। এটি আপনাকে যেকোনো সমস্যার সৃজনশীল সমাধান খুঁজে বের করতে সাহায্য করবে। প্রোগ্রামিং শিখলে আপনি ওয়েবসাইট, মোবাইল অ্যাপ, সফটওয়্যার, এমনকি গেমও তৈরি করতে পারবেন। এটি আপনার সৃজনশীলতাকে একটি নতুন মাত্রা দেবে এবং আপনাকে উদ্ভাবনী প্রজেক্টে কাজ করার সুযোগ দেবে।</p><p>বর্তমানে প্রোগ্রামিং দক্ষতার চাহিদা প্রায় সব ক্ষেত্রেই বাড়ছে। এটি একটি উচ্চ বেতনের ক্যারিয়ার গড়ার সুযোগ দেয় এবং আপনাকে ফ্রিল্যান্সিংয়ের মাধ্যমে যেকোনো স্থান থেকে কাজ করার স্বাধীনতা প্রদান করে। সফটওয়্যার ডেভেলপমেন্ট, ডেটা অ্যানালাইসিস, এবং আর্টিফিশিয়াল ইন্টেলিজেন্সের মতো ক্ষেত্রে প্রোগ্রামিং দক্ষতা অত্যন্ত গুরুত্বপূর্ণ।</p><p>প্রোগ্রামিং শেখার মাধ্যমে আপনি জটিল সমস্যাগুলো সহজে সমাধান করতে পারবেন। এটি আপনার সমালোচনামূলক চিন্তার দক্ষতাকে বাড়িয়ে তোলে এবং আপনাকে ভবিষ্যতের জন্য প্রস্তুত করে। প্রযুক্তির এই যুগে প্রোগ্রামিং হল একটি শক্তিশালী হাতিয়ার, যা আপনাকে দক্ষতার সাথে আপনার কাজের জন্য প্রযুক্তি ব্যবহার করতে শেখায়।</p><p>সংক্ষেপে, প্রোগ্রামিং শেখা মানে শুধুমাত্র একটি নতুন দক্ষতা অর্জন নয়, বরং নিজেকে ভবিষ্যতের জন্য প্রস্তুত করা। এটি আপনাকে নিজের প্রজেক্ট তৈরি, ক্যারিয়ার গড়া, এবং উদ্ভাবনী সমাধান খুঁজে বের করার ক্ষমতা দেবে। তাই প্রোগ্রামিং শেখা শুরু করুন এবং একটি উন্নত ও সম্ভাবনাময় ভবিষ্যতের দিকে এগিয়ে যান।</p>",
+                "image": "https://files.rabbil.com/why-choose-us-images/d6ygFI6GTniP0cqxg4f34sthrWTgG9HuwHF7yApp.png"
+            },
+            "message": ""
+        },
+        "req_body": null
+    },
+    {
+        "method": "GET",
+        "url": "https://rabbil.com/api/v1/home/reviews",
+        "duration_ms": 182.13,
+        "status": 200,
+        "res_body": {
+            "data": [
+                {
+                    "name": "Mohammad Sujon",
+                    "designation": "Web Developer",
+                    "comment": "এই কোর্সে অনেককিছু চিন্তা করতে শিখেছি , আগে যেগুলো চিন্তা করতে ভয় পেতাম, MERN STACK WEB DEV কোর্সটি আমার জন্য একটি জীবন পরিবর্তনকারী ছিল।",
+                    "avatar": "https://files.rabbil.com/capstone-reviews/bUXKO4Uypqcjylxr8MQTJGIsdBiU5fRucHXZZrqU.jpg",
+                    "photo": "https://files.rabbil.com/capstone-reviews/ZKBt74Np9gAMJEgmVJ4uM3kGfBUpUACyrDYsITyf.jpg"
+                },
+                {
+                    "name": "Arjun",
+                    "designation": "Web Developer",
+                    "comment": "নিজের চাকরির পাশাপাশি আমি নিয়মিত শেখা অব্যাহত আছে। ধন্যবাদ রাব্বিল হাসান ভাইকে কোর্সে যে উদ্দেশ্য আশা তার থেকেই বেশি কিছু পেয়েছি",
+                    "avatar": "https://files.rabbil.com/capstone-reviews/1SVijD0UEIvqUXEDE7MVntma7rDuvFIwU3ld7DQU.jpg",
+                    "photo": "https://files.rabbil.com/capstone-reviews/Sw7MuyEB5YikwI1leWy6Wsj0OsHNjDiK2zVN6ZJZ.jpg"
+                },
+                {
+                    "name": "Jayanta Mondal",
+                    "designation": "Web Developer",
+                    "comment": "According to me this is the best course among MERN stack courses in Bangladesh. I personally follow Rabbil sir. His lectures seem easy to me and complex concepts become clear after repeating few times",
+                    "avatar": "https://files.rabbil.com/capstone-reviews/8ilZ9kM5QyPOlZOQ57TgXNUJBsRKoPw2KtZBaAY2.jpg",
+                    "photo": "https://files.rabbil.com/capstone-reviews/BCGPXvvgUlt1Bg8uwgX4Ko8fvh48GudoWkN24dcT.jpg"
+                },
+                {
+                    "name": "Kamrul Hasan",
+                    "designation": "Web Developer",
+                    "comment": "This course is very good, I especially like the daily routines and the videos of these routines. And I love the presentation of this video",
+                    "avatar": "https://files.rabbil.com/capstone-reviews/WvVho3Ag0TIF17uxxcTQEnpJBZ8V2Jflmw19zxy5.jpg",
+                    "photo": "https://files.rabbil.com/capstone-reviews/g3goRsSBruzXRcOGCpDJBoZlnJJ7YyQLYhpZXTwo.jpg"
+                },
+                {
+                    "name": "Alamgir Hossen",
+                    "designation": "Web Developer",
+                    "comment": "রাব্বিল স্যার এর মার্ন স্ট্যাক কোর্সটি করছি এই কোর্স এ প্রথমে আমাদের কে Backend শিখানো হচ্ছে তার পর Frontend। প্রথমেই Backend এর দিকে ফোকাস করার কারন হচ্ছে একটি Software এর প্রাণকেন্দ হলো Backend। এই কোর্সটি করে আমি অনেক কিছু শিখতে পারছি এবং লার্নিং তাও খুব Industry Label Efficient",
+                    "avatar": "https://files.rabbil.com/capstone-reviews/DA2OKjpIOKqleixuD0JRofK4cWoRtYVKAvjzTpBI.jpg",
+                    "photo": "https://files.rabbil.com/capstone-reviews/znzHh6buP3pdNkfv7ecUVvuM3vKwPfbx4wbORzjW.jpg"
+                },
+                {
+                    "name": "Md.Monayem Hossain",
+                    "designation": "Web Developer",
+                    "comment": "ভাই এত সহজে REST API explain করেছেন যা কল্পনাই ছিলনা। আমার দেখা অন্যতম বেস্ট একজন মেনটর। Hats off Rabbil Hasan Rupom ভাই।",
+                    "avatar": "https://files.rabbil.com/capstone-reviews/6IlKBOhykWdABBZu5z8HcfGYrwKmsF9lgvii0WyG.jpg",
+                    "photo": "https://files.rabbil.com/capstone-reviews/y9gKNXfDBtFQEJHpWheKGtTt3jkm7OX2JsYqwcwS.jpg"
+                }
+            ],
+            "message": ""
+        },
+        "req_body": null
+    },
+    {
+        "method": "GET",
+        "url": "https://rabbil.com/api/v1/home/hero",
+        "duration_ms": 216.48,
+        "status": 200,
+        "res_body": {
+            "data": {
+                "title": "লার্ন কনফিডেন্টলি উইথ",
+                "name": "রাব্বিল হাসান",
+                "description": "সময় যদি করতে না চাও \"লস\"? টুডু লিস্ট ধরে হয়ে যাও \"বস\"",
+                "totalEnrolled": "4,583+ শিক্ষার্থী",
+                "totalFollowers": "75,000+ শিখছেন",
+                "totalCourses": "11 টি কোর্স",
+                "googleReview": "4.9 গুগল রিভিউ",
+                "image": "https://files.rabbil.com/hero-images/5tvEuwbHlU1uFATukkMO2fgFEiEeniXcFl72lrJG.webp"
+            },
+            "message": ""
+        },
+        "req_body": null
+    },
+    {
+        "method": "GET",
+        "url": "https://rabbil.com/api/v1/home/technologies",
+        "duration_ms": 219.89,
+        "status": 200,
+        "res_body": {
+            "data": [
+                {
+                    "name": "React",
+                    "image": "https://files.rabbil.com/technology-images/RCQ3bvd6j2rXrz2nekfs5CtlB6kdIYfo6UxIMxoJ.png"
+                },
+                {
+                    "name": "Node.js",
+                    "image": "https://files.rabbil.com/technology-images/u3elghzGfjQtET83Mh7G4GzjsNLoW0Qe22Ayxk3M.png"
+                },
+                {
+                    "name": "Laravel",
+                    "image": "https://files.rabbil.com/technology-images/fu1vqqfaGjB9CmtBhi11iNiFuED8A6NryyQvsiai.png"
+                },
+                {
+                    "name": "Flutter",
+                    "image": "https://files.rabbil.com/technology-images/gpCqX4JakMaV4X99dyyTLb3eYs7et6CXLjXZFBQF.png"
+                },
+                {
+                    "name": "Python",
+                    "image": "https://files.rabbil.com/technology-images/XyDmvxsmyP56CV3rflAu4KEnJgE1UrvJeJCNYqtr.png"
+                },
+                {
+                    "name": "JavaScript",
+                    "image": "https://files.rabbil.com/technology-images/yM6WZNpoNa8MgY9f948XJNWR8cB87hKIUmIv4dK3.png"
+                },
+                {
+                    "name": "TypeScript",
+                    "image": "https://files.rabbil.com/technology-images/7llnBStllWBbr1JFDlY4PsH388qze1g5XrW27Na7.png"
+                },
+                {
+                    "name": "MongoDB",
+                    "image": "https://files.rabbil.com/technology-images/maH2i3n5FY4PnbyeZg3NK6PkgVyGY8RlQNvSJGZK.png"
+                },
+                {
+                    "name": "MySQL",
+                    "image": "https://files.rabbil.com/technology-images/dRxUdKoU2XRy7EtFDKwqaafllzIPOWbvCi1OQUdC.png"
+                },
+                {
+                    "name": "Docker",
+                    "image": "https://files.rabbil.com/technology-images/WNyxduFdzWsvYFkWj5G6L9COgvb8Dd3xmxFZmL3l.png"
+                }
+            ],
+            "message": ""
+        },
+        "req_body": null
+    },
+    {
+        "method": "GET",
+        "url": "https://rabbil.com/api/v1/contact-info",
+        "duration_ms": 220.39,
+        "status": 200,
+        "res_body": {
+            "data": {
+                "address": "ঢাকা, বাংলাদেশ",
+                "email": "support@rabbil.com",
+                "phone": "+8801774688159",
+                "tagline": "আমাদের সাথে যোগাযোগ করুন, আমরা আপনাকে সাহায্য করতে প্রস্তুত।",
+                "socials": {
+                    "facebook": "https://www.facebook.com/programmerRabbil",
+                    "youtube": "https://www.youtube.com/c/RabbilHasanRupom",
+                    "linkedin": "https://www.linkedin.com/company/learnwithrabbil"
+                }
+            },
+            "message": ""
+        },
+        "req_body": null
+    },
+    {
+        "method": "GET",
+        "url": "https://rabbil.com/api/v1/me",
+        "duration_ms": 219.26,
+        "status": 401,
+        "res_body": {
+            "message": "Unauthenticated."
+        },
+        "req_body": null
+    },
+    {
+        "method": "GET",
+        "url": "https://rabbil.com/api/v1/courses",
+        "duration_ms": 222.19,
+        "status": 200,
+        "res_body": {
+            "data": [
+                {
+                    "id": 11,
+                    "title": "পাইথন FastAPI  এন্ড AI/ML ডেভেলপমেন্ট",
+                    "slug": "python-fastapi-high-skilled-backend-development",
+                    "shortDescription": "FastAPI হলো আধুনিক Python Backend Framework, যা দিয়ে High Performance REST API, AI/ML API, Automation System এবং Scalable Backend তৈরি করা যায়। React, Next.js, Mobile App, IoT ও Enterprise System এর জন্য FastAPI বর্তমানে অন্যতম জনপ্রিয় চয়েস।",
+                    "category": "Backend",
+                    "categoryId": 3,
+                    "level": "ইন্টারমিডিয়েট",
+                    "levelId": 2,
+                    "image": "https://files.rabbil.com/course-images/JvNh3EELZ03yEktPfOoTATacewxgzgVTWej7D0JZ.webp",
+                    "videoUrl": "https://youtu.be/JyOjd8mChTM",
+                    "isTop": true,
+                    "isFree": false,
+                    "price": 1250,
+                    "regularPrice": 2500,
+                    "discountPercent": 50,
+                    "rating": 4.5,
+                    "ratingCount": 31,
+                    "totalHours": "25 ঘন্টা রানিং...",
+                    "totalLessons": 188,
+                    "enrollmentCount": 363,
+                    "offer": {
+                        "seatsLeft": 11,
+                        "endsAt": "2026-12-25T17:59:59+00:00"
+                    }
+                },
+                {
+                    "id": 12,
+                    "title": "ডেটাবেজ ইঞ্জিনিয়ারিং",
+                    "slug": "database-engineering",
+                    "shortDescription": "শুরু থেকে প্রোডাকশন লেভেল পর্যন্ত SQL, PostgreSQL ও Redis, ডাটাবেজ ডিজাইন, ERD, ইনডেক্সিং, অ্যাডভান্সড কুয়েরি, পারফরম্যান্স অপটিমাইজেশন, প্রোডাকশন ডিপ্লয়মেন্ট, রিয়েল-ওয়ার্ল্ড প্রজেক্ট, ইন্টারভিউ প্রস্তুতি নিয়ে কমপ্লিট জার্নি।",
+                    "category": "Database",
+                    "categoryId": 7,
+                    "level": "অ্যাডভান্সড",
+                    "levelId": 3,
+                    "image": "https://files.rabbil.com/course-images/zMRbDPP3Esx2F3YRlUmlLllQD8cSf6xZOwv31pP7.webp",
+                    "videoUrl": "https://youtu.be/6nZpFDu_laI",
+                    "isTop": true,
+                    "isFree": false,
+                    "price": 1250,
+                    "regularPrice": 2500,
+                    "discountPercent": 50,
+                    "rating": 5,
+                    "ratingCount": 1,
+                    "totalHours": "25 Hours",
+                    "totalLessons": 100,
+                    "enrollmentCount": 362,
+                    "offer": {
+                        "seatsLeft": 9,
+                        "endsAt": "2026-12-25T17:59:59+00:00"
+                    }
+                },
+                {
+                    "id": 7,
+                    "title": "DJANGO ওয়েব ডেভেলপমেন্ট",
+                    "slug": "django-web-development",
+                    "shortDescription": "এই কোর্সে জিরো থেকে Django Web Development উপস্থাপন করা হয়েছে। Django Backend, Frontend, Template, ORM, Django Admin ও Full Stack Project Development সহ Real World Project ভিত্তিক প্র্যাকটিক্যাল বিষয়গুলো অন্তর্ভুক্ত করা হয়েছে।",
+                    "category": "Web Development",
+                    "categoryId": 1,
+                    "level": "ইন্টারমিডিয়েট",
+                    "levelId": 2,
+                    "image": "https://files.rabbil.com/course-images/Dnf1iIIe4BweJ7rm4uAAVbdEV4yO1s8fQc8rUfgp.webp",
+                    "videoUrl": "https://www.youtube.com/watch?v=UiRGfuE8rLE",
+                    "isTop": true,
+                    "isFree": false,
+                    "price": 1250,
+                    "regularPrice": 2500,
+                    "discountPercent": 50,
+                    "rating": 5,
+                    "ratingCount": 29,
+                    "totalHours": "25 ঘন্টা",
+                    "totalLessons": 117,
+                    "enrollmentCount": 163,
+                    "offer": {
+                        "seatsLeft": 9,
+                        "endsAt": "2026-12-25T17:59:59+00:00"
+                    }
+                },
+                {
+                    "id": 10,
+                    "title": "পাইথন ওয়েব অটোমেশন এন্ড স্ক্রাপিং",
+                    "slug": "python-web-automation-and-scraping",
+                    "shortDescription": "এই সিরিজে অটোমেশন, স্ক্রাপিং ও বট (BOT) ডেভেলপমেন্ট শেখানো হয়েছে, যা একটি হাই ডিমান্ড স্কিল। বাস্তব প্রজেক্টে Process Automate করা, Data Scraping, Bot তৈরি, Server রেডি করা ও Deploy করার বিস্তারিতভাবে দেখানো হয়েছে",
+                    "category": "AI Automation",
+                    "categoryId": 8,
+                    "level": "অ্যাডভান্সড",
+                    "levelId": 3,
+                    "image": "https://files.rabbil.com/course-images/Yq1d6Ug3tAmMHFkr8LZgWDbIo9tMxn0R5H5elT1x.webp",
+                    "videoUrl": "https://www.youtube.com/watch?v=ORK0OOLku8g",
+                    "isTop": true,
+                    "isFree": false,
+                    "price": 1250,
+                    "regularPrice": 2500,
+                    "discountPercent": 50,
+                    "rating": 5,
+                    "ratingCount": 31,
+                    "totalHours": "17 ঘন্টা",
+                    "totalLessons": 82,
+                    "enrollmentCount": 321,
+                    "offer": {
+                        "seatsLeft": 13,
+                        "endsAt": "2026-12-25T17:59:59+00:00"
+                    }
+                },
+                {
+                    "id": 2,
+                    "title": "ফ্লাটার অ্যাপ ডেভেলপমেন্ট",
+                    "slug": "flutter-app-development",
+                    "shortDescription": "Cover Dart & Flutter for Android & iOS, Become a Complete Mobile Application Developer from Scratch",
+                    "category": "Mobile Development",
+                    "categoryId": 2,
+                    "level": "বিগিনার",
+                    "levelId": 1,
+                    "image": "https://files.rabbil.com/course-images/WFAcsnb33V4kTyDpK7d7U1qlftCG44ttNt9HyDPj.webp",
+                    "videoUrl": "https://www.youtube.com/embed/h6L2KIh9O1g",
+                    "isTop": false,
+                    "isFree": false,
+                    "price": 1250,
+                    "regularPrice": 2500,
+                    "discountPercent": 50,
+                    "rating": 5,
+                    "ratingCount": 21,
+                    "totalHours": "20 Hours+",
+                    "totalLessons": 200,
+                    "enrollmentCount": 257,
+                    "offer": {
+                        "seatsLeft": 11,
+                        "endsAt": "2026-12-25T17:59:59+00:00"
+                    }
+                },
+                {
+                    "id": 8,
+                    "title": "Next.js & Prisma ফুলস্ট্যাক ওয়েব ডেভেলপমেন্ট",
+                    "slug": "nextjs-prisma-fullstack-web-development",
+                    "shortDescription": "Comprehensive Dive in Next.js Front End Back End & Prisma Database ORM for Full Stack Development",
+                    "category": "Web Development",
+                    "categoryId": 1,
+                    "level": "ইন্টারমিডিয়েট",
+                    "levelId": 2,
+                    "image": "https://files.rabbil.com/course-images/K3dyatGAIallfTFwK2x4Hu0inwBXyHvpMr2WEQMG.webp",
+                    "videoUrl": "https://www.canva.com/design/DAGe-xJE9WE/YoHmMZO3zuaJ6TvCaRHLlQ/view?embed",
+                    "isTop": false,
+                    "isFree": false,
+                    "price": 1250,
+                    "regularPrice": 2500,
+                    "discountPercent": 50,
+                    "rating": 4.9,
+                    "ratingCount": 23,
+                    "totalHours": "25 ঘন্টা",
+                    "totalLessons": 151,
+                    "enrollmentCount": 73,
+                    "offer": {
+                        "seatsLeft": 7,
+                        "endsAt": "2026-12-25T17:59:59+00:00"
+                    }
+                },
+                {
+                    "id": 4,
+                    "title": "মাস্টার অন পাইথন প্রোগ্রামিং",
+                    "slug": "master-on-python-programming",
+                    "shortDescription": "আপনি এমন একটি সময়ে পাইথন শিখছেন,যখন ভবিষ্যৎ পাইথনে এগিয়ে যাচ্ছে। পাইথন শুধু ওয়েব ডেভেলপমেন্টের জন্য নয়, এটি ডেটা সায়েন্স,অটোমেশন,মেশিন লার্নিং সর্বত্র ব্যবহৃত হয়।",
+                    "category": "Programming",
+                    "categoryId": 4,
+                    "level": "বিগিনার",
+                    "levelId": 1,
+                    "image": "https://files.rabbil.com/course-images/UKCzUpDF9g9sktJ9raeTMAiS1FFQmFVEtPPXTQPC.webp",
+                    "videoUrl": "https://www.youtube.com/watch?v=8SIrWo7U1co",
+                    "isTop": true,
+                    "isFree": false,
+                    "price": 500,
+                    "regularPrice": null,
+                    "discountPercent": 0,
+                    "rating": 5,
+                    "ratingCount": 4,
+                    "totalHours": "14 ঘন্টা",
+                    "totalLessons": 67,
+                    "enrollmentCount": 1374,
+                    "offer": null
+                },
+                {
+                    "id": 3,
+                    "title": "মাষ্টার অন গিট এন্ড গিটহাব",
+                    "slug": "master-on-git-and-github",
+                    "shortDescription": "গিট গিটহাব শিখুন একদম শুরু থেকে ধারাবাহিক । বিস্তারিত তথ্য প্রাক্টিক্যাল ব্যাবহার এবং ইমপ্লিমেন্টেশন",
+                    "category": "DevOps",
+                    "categoryId": 6,
+                    "level": "ইন্টারমিডিয়েট",
+                    "levelId": 2,
+                    "image": "https://files.rabbil.com/course-images/vo92kWKVfweTWEh4VMRDa4d42nKa0gtPMJdMQU7s.webp",
+                    "videoUrl": "https://www.youtube.com/watch?v=AqVU2jGAiHk",
+                    "isTop": false,
+                    "isFree": false,
+                    "price": 500,
+                    "regularPrice": null,
+                    "discountPercent": 0,
+                    "rating": 0,
+                    "ratingCount": 0,
+                    "totalHours": "6 ঘন্টা",
+                    "totalLessons": 24,
+                    "enrollmentCount": 178,
+                    "offer": null
+                },
+                {
+                    "id": 9,
+                    "title": "জাভাস্ক্রিপ্ট OOP এবং ডিজাইন প্যাটার্ন",
+                    "slug": "javascript-oop-and-design-pattern",
+                    "shortDescription": "Comprehensive Dive in JavaScript Object Oriented Programming & Design Pattern",
+                    "category": "Web Development",
+                    "categoryId": 1,
+                    "level": "বিগিনার",
+                    "levelId": 1,
+                    "image": "https://files.rabbil.com/course-images/7BkQYKq62VYj0df9ImzwbwkDT9MjkaEwRcRmVJTc.webp",
+                    "videoUrl": "https://www.canva.com/design/DAGfd51P7VQ/jcqzebjSdcMGCSe0bYEp8w/view?embed",
+                    "isTop": false,
+                    "isFree": false,
+                    "price": 500,
+                    "regularPrice": null,
+                    "discountPercent": 0,
+                    "rating": 4.9,
+                    "ratingCount": 117,
+                    "totalHours": "4 ঘন্টা",
+                    "totalLessons": 27,
+                    "enrollmentCount": 754,
+                    "offer": null
+                },
+                {
+                    "id": 5,
+                    "title": "সফটওয়্যার ইঞ্জিনিয়ারিং কৌশল",
+                    "slug": "software-engineering-strategy",
+                    "shortDescription": "সফটওয়্যার ইঞ্জিনিয়ারিং  প্রজেক্ট শুরু থেকে শেষ পর্যন্ত",
+                    "category": "Web Development",
+                    "categoryId": 1,
+                    "level": "বিগিনার",
+                    "levelId": 1,
+                    "image": "https://files.rabbil.com/course-images/AXL0i7aWEpqgpDhfm9M7AbYR3Aii9r3fae5hNzPb.webp",
+                    "videoUrl": "https://www.canva.com/design/DAGYUgkoThc/fMJH-b9JZ_z-NXnnDRmg8w/view?embed",
+                    "isTop": false,
+                    "isFree": false,
+                    "price": 500,
+                    "regularPrice": null,
+                    "discountPercent": 0,
+                    "rating": 0,
+                    "ratingCount": 0,
+                    "totalHours": "6 ঘন্টা",
+                    "totalLessons": 32,
+                    "enrollmentCount": 284,
+                    "offer": null
+                }
+            ],
+            "message": ""
+        },
+        "req_body": null
+    },
+    {
+        "method": "GET",
+        "url": "https://rabbil.com/api/v1/home/recommendations",
+        "duration_ms": 224.3,
+        "status": 200,
+        "res_body": {
+            "data": [
+                {
+                    "title": "মাস্টার অন সিস্টেম ডিজাইন",
+                    "description": "ছোট কনসেপ্ট থেকে বড় আর্কিটেকচার",
+                    "image": "https://files.rabbil.com/recommendation-images/u5KKLcw3dOS12QE2sOIfeJ99dLi47JqiUSU061jj.png",
+                    "link": "https://systemflow.dev"
+                },
+                {
+                    "title": "ডেটাবেজ ইঞ্জিনিয়ারিং",
+                    "description": "শুরু থেকে প্রোডাকশন লেভেল পর্যন্ত SQL, PostgreSQL ও Redis",
+                    "image": "https://files.rabbil.com/recommendation-images/Vj1L2r6DthjG24FIjWkAqC9ePmruuimzt0CSYPrC.png",
+                    "link": "/course-details/database-engineering"
+                },
+                {
+                    "title": "ওয়েব অটোমেশন",
+                    "description": "এই সিরিজে অটোমেশন স্ক্রাপিং ও বট (BOT) ডেভেলপমেন্ট শিখবেন",
+                    "image": "https://files.rabbil.com/recommendation-images/DXEwFjSscZmmeLc7TvP3z7Rg41N2mryIQgQ01jn7.png",
+                    "link": "/course-details/python-web-automation-and-scraping"
+                },
+                {
+                    "title": "ব্যাকএন্ড ডেভেলপমেন্ট",
+                    "description": "ব্যাক-এন্ড, Rest API, হাইস্কিল্ড AI/ML API ডেভেলপমেন্ট",
+                    "image": "https://files.rabbil.com/recommendation-images/tmU8G070CHZOk0XHMJaKkuTZ13xuPjxMc897L03b.png",
+                    "link": "/course-details/python-fastapi-high-skilled-backend-development"
+                },
+                {
+                    "title": "পাইথন প্রোগ্রামিং",
+                    "description": "পাইথন দক্ষতা বাড়ানোর জন্য এটি খুবই গুরুত্বপূর্ণ সময়",
+                    "image": "https://files.rabbil.com/recommendation-images/l2V5sNF3U2ak4XrM13UbKyJALAJIxlZ6r123trKN.png",
+                    "link": "/course-details/master-on-python-programming"
+                }
+            ],
+            "message": ""
+        },
+        "req_body": null
+    },
+    {
+        "method": "GET",
+        "url": "https://rabbil.com/api/v1/home/system-design-pricing",
+        "duration_ms": 519.14,
+        "status": 200,
+        "res_body": {
+            "data": {
+                "regular": 2980,
+                "price": 1490,
+                "discountPercent": 50,
+                "seats": 50,
+                "seatsLeft": 13,
+                "offerActive": true,
+                "seatsFilled": 37,
+                "learners": 253
+            },
+            "message": ""
+        },
+        "req_body": null
+    },
+    {
+        "method": "GET",
+        "url": "https://rabbil.com/api/v1/services/resume-builder",
+        "duration_ms": 173.68,
+        "status": 200,
+        "res_body": {
+            "data": {
+                "slug": "resume-builder",
+                "title": "AI Resume Builder",
+                "price": "1500.00",
+                "payablePrice": "750.00",
+                "isActive": true,
+                "isPurchased": false
+            },
+            "message": ""
+        },
+        "req_body": null
+    }
+]
